@@ -1,0 +1,34 @@
+---
+title: "Miriam Lim Leal"
+about:
+  template: jolla
+  image: profile.jpg
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/miriam-lim-leal-a77911271/
+    - icon: github
+      text: GitHub
+      href: https://github.com/Miriam-36
+    - icon: envelope
+      text: Email
+      href: mailto:limlealmiriam@gmail.com
+---
+
+Data analyst who turns messy information into clear decisions. Based in Your City, Spain.
+
+## Skills
+
+Python, SQL, Power BI, Pandas, statistics. format: html editor: visual ---
+
+Data analyst with a background in Sociology and Computational Social Science
+
+Data analyst who turns messy information into clear decisions. Based in Madrid, Spain.
+
+[See my projects](projects.qmd)
+
+## Contact
+
+- [Email](limlealmiriam@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/miriam-lim-leal-a77911271/)
+- [GitHub](https://github.com/Miriam-36)

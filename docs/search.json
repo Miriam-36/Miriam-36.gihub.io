@@ -1,0 +1,37 @@
+[
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Website portfolio2",
+    "section": "",
+    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Miriam Lim Leal",
+    "section": "",
+    "text": "Data analyst who turns messy information into clear decisions. Based in Your City, Spain."
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "Miriam Lim Leal",
+    "section": "Skills",
+    "text": "Skills\nPython, SQL, Power BI, Pandas, statistics. format: html editor: visual —\nData analyst with a background in Sociology and Computational Social Science\nData analyst who turns messy information into clear decisions. Based in Madrid, Spain.\nSee my projects"
+  },
+  {
+    "objectID": "index.html#contact",
+    "href": "index.html#contact",
+    "title": "Miriam Lim Leal",
+    "section": "Contact",
+    "text": "Contact\n\nEmail\nLinkedIn\nGitHub"
+  }
+]
